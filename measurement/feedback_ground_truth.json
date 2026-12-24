@@ -1,0 +1,127 @@
+{
+  "note": "Made-up comments. An empty themes list means the comment is unclear.",
+  "comments": [
+    {
+      "file": "comment_01.txt",
+      "themes": [
+        "delivery",
+        "quality"
+      ]
+    },
+    {
+      "file": "comment_02.txt",
+      "themes": [
+        "usability"
+      ]
+    },
+    {
+      "file": "comment_03.txt",
+      "themes": [
+        "price",
+        "quality"
+      ]
+    },
+    {
+      "file": "comment_04.txt",
+      "themes": [
+        "support"
+      ]
+    },
+    {
+      "file": "comment_05.txt",
+      "themes": [
+        "price"
+      ]
+    },
+    {
+      "file": "comment_06.txt",
+      "themes": [
+        "usability"
+      ]
+    },
+    {
+      "file": "comment_07.txt",
+      "themes": []
+    },
+    {
+      "file": "comment_08.txt",
+      "themes": [
+        "delivery"
+      ]
+    },
+    {
+      "file": "comment_09.txt",
+      "themes": [
+        "delivery"
+      ]
+    },
+    {
+      "file": "comment_10.txt",
+      "themes": [
+        "price"
+      ]
+    },
+    {
+      "file": "comment_11.txt",
+      "themes": [
+        "quality"
+      ]
+    },
+    {
+      "file": "comment_12.txt",
+      "themes": [
+        "quality",
+        "usability"
+      ]
+    },
+    {
+      "file": "comment_13.txt",
+      "themes": [
+        "support"
+      ]
+    },
+    {
+      "file": "comment_14.txt",
+      "themes": [
+        "quality",
+        "delivery"
+      ]
+    },
+    {
+      "file": "comment_15.txt",
+      "themes": [
+        "quality"
+      ]
+    },
+    {
+      "file": "comment_16.txt",
+      "themes": [
+        "usability"
+      ]
+    },
+    {
+      "file": "comment_17.txt",
+      "themes": [
+        "price",
+        "delivery"
+      ]
+    },
+    {
+      "file": "comment_18.txt",
+      "themes": []
+    },
+    {
+      "file": "comment_19.txt",
+      "themes": [
+        "support"
+      ]
+    },
+    {
+      "file": "comment_20.txt",
+      "themes": [
+        "delivery",
+        "quality"
+      ]
+    }
+  ]
+}
