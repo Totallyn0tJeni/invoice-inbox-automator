@@ -1,0 +1,252 @@
+{
+  "note": "Made-up invoices. Vendor is null where the sample has no vendor name.",
+  "invoices": [
+    {
+      "file": "invoice_01_stacked.pdf",
+      "layout": "stacked",
+      "vendor": "Brightwater Office Supply Ltd.",
+      "invoice_number": "INV-2026-0001",
+      "date": "2026-03-02",
+      "total": "1505.59"
+    },
+    {
+      "file": "invoice_02_tax_and_long_date.pdf",
+      "layout": "tax_and_long_date",
+      "vendor": "Cedar Ridge Print Co.",
+      "invoice_number": "INV-2026-0002",
+      "date": "2026-09-20",
+      "total": "2957.23"
+    },
+    {
+      "file": "invoice_03_bare_header.pdf",
+      "layout": "bare_header",
+      "vendor": null,
+      "invoice_number": "INV-2026-0003",
+      "date": "2026-02-22",
+      "total": "3545.75"
+    },
+    {
+      "file": "invoice_04_table.pdf",
+      "layout": "table",
+      "vendor": "Pinecrest Catering Ltd.",
+      "invoice_number": "INV-2026-0004",
+      "date": "2026-11-04",
+      "total": "2516.22"
+    },
+    {
+      "file": "invoice_05_balance_due.pdf",
+      "layout": "balance_due",
+      "vendor": "Quillfeather Software Inc.",
+      "invoice_number": "INV-2026-0005",
+      "date": "2026-08-04",
+      "total": "3150.82"
+    },
+    {
+      "file": "invoice_06_stacked.pdf",
+      "layout": "stacked",
+      "vendor": "Tessellate Parts Corp.",
+      "invoice_number": "INV-2026-0006",
+      "date": "2026-10-08",
+      "total": "3821.90"
+    },
+    {
+      "file": "invoice_07_tax_and_long_date.pdf",
+      "layout": "tax_and_long_date",
+      "vendor": "Larkspur Cleaning Services",
+      "invoice_number": "INV-2026-0007",
+      "date": "2026-09-09",
+      "total": "3417.14"
+    },
+    {
+      "file": "invoice_08_bare_header.pdf",
+      "layout": "bare_header",
+      "vendor": null,
+      "invoice_number": "INV-2026-0008",
+      "date": "2026-10-28",
+      "total": "1809.09"
+    },
+    {
+      "file": "invoice_09_table.pdf",
+      "layout": "table",
+      "vendor": "Brightwater Office Supply Ltd.",
+      "invoice_number": "INV-2026-0009",
+      "date": "2026-01-02",
+      "total": "2487.68"
+    },
+    {
+      "file": "invoice_10_balance_due.pdf",
+      "layout": "balance_due",
+      "vendor": "Cedar Ridge Print Co.",
+      "invoice_number": "INV-2026-0010",
+      "date": "2026-02-26",
+      "total": "1205.98"
+    },
+    {
+      "file": "invoice_11_stacked.pdf",
+      "layout": "stacked",
+      "vendor": "Halvorsen Electrical Inc.",
+      "invoice_number": "INV-2026-0011",
+      "date": "2026-02-20",
+      "total": "2082.19"
+    },
+    {
+      "file": "invoice_12_tax_and_long_date.pdf",
+      "layout": "tax_and_long_date",
+      "vendor": "Pinecrest Catering Ltd.",
+      "invoice_number": "INV-2026-0012",
+      "date": "2026-09-09",
+      "total": "3099.82"
+    },
+    {
+      "file": "invoice_13_bare_header.pdf",
+      "layout": "bare_header",
+      "vendor": null,
+      "invoice_number": "INV-2026-0013",
+      "date": "2026-04-18",
+      "total": "1637.09"
+    },
+    {
+      "file": "invoice_14_table.pdf",
+      "layout": "table",
+      "vendor": "Tessellate Parts Corp.",
+      "invoice_number": "INV-2026-0014",
+      "date": "2026-06-28",
+      "total": "3921.26"
+    },
+    {
+      "file": "invoice_15_balance_due.pdf",
+      "layout": "balance_due",
+      "vendor": "Larkspur Cleaning Services",
+      "invoice_number": "INV-2026-0015",
+      "date": "2026-07-02",
+      "total": "3236.13"
+    },
+    {
+      "file": "invoice_16_stacked.pdf",
+      "layout": "stacked",
+      "vendor": "Morrow Field Equipment Ltd.",
+      "invoice_number": "INV-2026-0016",
+      "date": "2026-09-20",
+      "total": "2915.23"
+    },
+    {
+      "file": "invoice_17_tax_and_long_date.pdf",
+      "layout": "tax_and_long_date",
+      "vendor": "Brightwater Office Supply Ltd.",
+      "invoice_number": "INV-2026-0017",
+      "date": "2026-06-24",
+      "total": "487.58"
+    },
+    {
+      "file": "invoice_18_bare_header.pdf",
+      "layout": "bare_header",
+      "vendor": "Cedar Ridge Print Co.",
+      "invoice_number": "INV-2026-0018",
+      "date": "2026-10-03",
+      "total": "1225.12"
+    },
+    {
+      "file": "invoice_19_table.pdf",
+      "layout": "table",
+      "vendor": "Halvorsen Electrical Inc.",
+      "invoice_number": "INV-2026-0019",
+      "date": "2026-08-23",
+      "total": "632.28"
+    },
+    {
+      "file": "invoice_20_balance_due.pdf",
+      "layout": "balance_due",
+      "vendor": "Pinecrest Catering Ltd.",
+      "invoice_number": "INV-2026-0020",
+      "date": "2026-10-23",
+      "total": "1291.27"
+    },
+    {
+      "file": "invoice_21_stacked.pdf",
+      "layout": "stacked",
+      "vendor": "Quillfeather Software Inc.",
+      "invoice_number": "INV-2026-0021",
+      "date": "2026-07-08",
+      "total": "1700.75"
+    },
+    {
+      "file": "invoice_22_tax_and_long_date.pdf",
+      "layout": "tax_and_long_date",
+      "vendor": "Tessellate Parts Corp.",
+      "invoice_number": "INV-2026-0022",
+      "date": "2026-08-05",
+      "total": "492.09"
+    },
+    {
+      "file": "invoice_23_bare_header.pdf",
+      "layout": "bare_header",
+      "vendor": "Larkspur Cleaning Services",
+      "invoice_number": "INV-2026-0023",
+      "date": "2026-10-27",
+      "total": "2253.44"
+    },
+    {
+      "file": "invoice_24_table.pdf",
+      "layout": "table",
+      "vendor": "Morrow Field Equipment Ltd.",
+      "invoice_number": "INV-2026-0024",
+      "date": "2026-03-01",
+      "total": "1747.74"
+    },
+    {
+      "file": "invoice_25_balance_due.pdf",
+      "layout": "balance_due",
+      "vendor": "Brightwater Office Supply Ltd.",
+      "invoice_number": "INV-2026-0025",
+      "date": "2026-11-04",
+      "total": "3511.70"
+    },
+    {
+      "file": "invoice_26_stacked.pdf",
+      "layout": "stacked",
+      "vendor": "Cedar Ridge Print Co.",
+      "invoice_number": "INV-2026-0026",
+      "date": "2026-07-23",
+      "total": "4151.26"
+    },
+    {
+      "file": "invoice_27_tax_and_long_date.pdf",
+      "layout": "tax_and_long_date",
+      "vendor": "Halvorsen Electrical Inc.",
+      "invoice_number": "INV-2026-0027",
+      "date": "2026-05-13",
+      "total": "3831.10"
+    },
+    {
+      "file": "invoice_28_bare_header.pdf",
+      "layout": "bare_header",
+      "vendor": "Pinecrest Catering Ltd.",
+      "invoice_number": "INV-2026-0028",
+      "date": "2026-10-16",
+      "total": "3710.83"
+    },
+    {
+      "file": "invoice_29_table.pdf",
+      "layout": "table",
+      "vendor": "Quillfeather Software Inc.",
+      "invoice_number": "INV-2026-0029",
+      "date": "2026-09-03",
+      "total": "2090.76"
+    },
+    {
+      "file": "invoice_30_balance_due.pdf",
+      "layout": "balance_due",
+      "vendor": "Tessellate Parts Corp.",
+      "invoice_number": "INV-2026-0030",
+      "date": "2026-01-13",
+      "total": "2336.02"
+    }
+  ],
+  "unreadable": [
+    "unreadable_corrupt.pdf",
+    "unreadable_empty.pdf"
+  ],
+  "duplicates": [
+    "invoice_01_stacked_copy.pdf"
+  ]
+}
