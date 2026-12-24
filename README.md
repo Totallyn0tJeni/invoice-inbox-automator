@@ -59,6 +59,14 @@ Each field has its own rule and returns a value and a confidence score. A labele
 
 Dates are converted to the year-month-day form (`2026-03-05`). A numeric date such as `05/04/2026` could be read two ways, so the tool leaves it blank and flags it rather than guess.
 
+## Browser upload page (optional)
+
+```bash
+python -m invoice_inbox.web
+```
+
+Then open http://127.0.0.1:5000, choose invoice files, and download a zip with both spreadsheets and the run log. Files are processed in a temporary folder and deleted afterwards.
+
 ## Running the tests
 
 ```bash
@@ -85,7 +93,7 @@ To regenerate the sample set, install the development requirements and run `pyth
 - **Scanned invoices are not supported.** Files with no text layer are logged as unreadable. Reading scanned images is the optional stage in the build guide.
 - **Unusual layouts go to review.** The rules were written for the five layouts in the sample set. Real invoices will need more rules, added only where the measurements show errors.
 - **The sample set is synthetic.** Accuracy on real invoices has not been measured.
-- **There is no browser upload page.** That is the optional Phase 8 in the build guide.
+- **The browser upload page is local only.** Run `python -m invoice_inbox.web` and open http://127.0.0.1:5000. It is not hosted anywhere.
 
 See [`docs/decision-log.md`](docs/decision-log.md) for the reasoning behind each rule and the cases where it fails.
 
