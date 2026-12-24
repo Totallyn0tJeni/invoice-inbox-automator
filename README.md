@@ -1,3 +1,5 @@
+[![tests](https://github.com/Totallyn0tJeni/invoice-inbox-automator/actions/workflows/tests.yml/badge.svg)](https://github.com/Totallyn0tJeni/invoice-inbox-automator/actions/workflows/tests.yml)
+
 # Invoice Inbox Automator
 
 Drop invoice files into a folder, run one command, and get a spreadsheet of the vendor, invoice number, date, and total from each one. Any row the tool is unsure about goes to a separate review spreadsheet with the reason written beside it. Duplicate invoices are skipped, and every run is logged with a timestamp.
@@ -59,6 +61,14 @@ Each field has its own rule and returns a value and a confidence score. A labele
 
 Dates are converted to the year-month-day form (`2026-03-05`). A numeric date such as `05/04/2026` could be read two ways, so the tool leaves it blank and flags it rather than guess.
 
+## Browser upload page (optional)
+
+```bash
+python -m invoice_inbox.web
+```
+
+Then open http://127.0.0.1:5000, choose invoice files, and download a zip with both spreadsheets and the run log. Files are processed in a temporary folder and deleted afterwards.
+
 ## Running the tests
 
 ```bash
@@ -85,9 +95,13 @@ To regenerate the sample set, install the development requirements and run `pyth
 - **Scanned invoices need Tesseract.** Files with no text layer are read by optical character recognition (OCR) when Tesseract is installed. Every OCR result goes to review, because OCR errors are easy to miss. Without Tesseract, scanned files are logged as skipped. See [`measurement/SCANNED_RESULTS.md`](measurement/SCANNED_RESULTS.md).
 - **Unusual layouts go to review.** The rules were written for the five layouts in the sample set. Real invoices will need more rules, added only where the measurements show errors.
 - **The sample set is synthetic.** Accuracy on real invoices has not been measured.
-- **There is no browser upload page.** That is the optional Phase 8 in the build guide.
+- **The browser upload page is local only.** Run `python -m invoice_inbox.web` and open http://127.0.0.1:5000. It is not hosted anywhere.
 
 See [`docs/decision-log.md`](docs/decision-log.md) for the reasoning behind each rule and the cases where it fails.
+
+## Stretch goal: customer feedback themes
+
+The same flow applies to a folder of feedback comments. `python -m feedback_themes run --inbox feedback_samples --out output` counts how many comments mention each theme (delivery, price, quality, support, usability) and sends comments with no matching theme to a review workbook. `python -m feedback_themes evaluate` measures this against `measurement/feedback_ground_truth.json`. The method and its known weak points are in [`docs/feedback-decision-log.md`](docs/feedback-decision-log.md).
 
 ## License
 
