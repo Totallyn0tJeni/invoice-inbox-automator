@@ -8,13 +8,14 @@ from __future__ import annotations
 
 import calendar
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import date
 from pathlib import Path
 
 import pdfplumber
 
 CONFIDENCE_THRESHOLD = 0.8
+OCR_CONFIDENCE_CAP = 0.75  # below the threshold, so scanned invoices always reach review
 FIELD_NAMES = ("vendor", "invoice_number", "date", "total")
 
 MONTHS: dict[str, int] = {}
@@ -176,10 +177,51 @@ def read_pdf_text(path: str | Path) -> str:
     with pdfplumber.open(path) as pdf:
         text = "\n".join((page.extract_text() or "") for page in pdf.pages)
     if not text.strip():
-        raise UnreadableInvoice("no text layer found (scanned files are not supported yet)")
+        raise UnreadableInvoice("no text layer found")
     return text
+
+
+def ocr_available() -> bool:
+    """True when the Tesseract program and the Python wrapper are both installed."""
+    try:
+        import pytesseract
+
+        pytesseract.get_tesseract_version()
+        return True
+    except Exception:
+        return False
+
+
+def ocr_pdf_text(path: str | Path, resolution: int = 300) -> str:
+    """Read the text of a scanned PDF page by page with Tesseract optical character recognition."""
+    import pytesseract
+
+    parts = []
+    with pdfplumber.open(path) as pdf:
+        for page in pdf.pages:
+            image = page.to_image(resolution=resolution).original
+            parts.append(pytesseract.image_to_string(image))
+    return "\n".join(parts)
+
+
+def _cap_for_ocr(invoice: Invoice) -> Invoice:
+    """OCR errors are easy to miss, so every OCR-read field stays below the review threshold."""
+    capped = {
+        name: FieldResult(result.value, min(result.confidence, OCR_CONFIDENCE_CAP),
+                          f"{result.reason} (read by OCR)")
+        for name, result in invoice.fields().items()
+    }
+    return replace(invoice, **capped)
 
 
 def extract_invoice_from_pdf(path: str | Path) -> Invoice:
     path = Path(path)
-    return extract_invoice_from_text(read_pdf_text(path), source=path.name)
+    try:
+        return extract_invoice_from_text(read_pdf_text(path), source=path.name)
+    except UnreadableInvoice:
+        if not ocr_available():
+            raise UnreadableInvoice("no text layer found and OCR is not installed (scanned files need OCR)")
+    text = ocr_pdf_text(path)
+    if not text.strip():
+        raise UnreadableInvoice("no readable text (no text layer, and OCR found nothing)")
+    return _cap_for_ocr(extract_invoice_from_text(text, source=path.name))

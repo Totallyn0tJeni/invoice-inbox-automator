@@ -85,4 +85,4 @@ def test_valid_pdf_with_no_text_is_skipped_not_fatal(tmp_path):
     summary = run_pipeline(inbox, tmp_path / "out")
     statuses = {o.file: o.status for o in summary.outcomes}
     assert statuses == {"blank_scan.pdf": "skipped", "notes.txt": "skipped"}
-    assert "no text layer" in summary.outcomes[0].detail
+    assert "no readable text" in summary.outcomes[0].detail or "no text layer" in summary.outcomes[0].detail

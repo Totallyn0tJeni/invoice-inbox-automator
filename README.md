@@ -92,7 +92,7 @@ To regenerate the sample set, install the development requirements and run `pyth
 
 ## Known limits
 
-- **Scanned invoices are not supported.** Files with no text layer are logged as unreadable. Reading scanned images is the optional stage in the build guide.
+- **Scanned invoices need Tesseract.** Files with no text layer are read by optical character recognition (OCR) when Tesseract is installed. Every OCR result goes to review, because OCR errors are easy to miss. Without Tesseract, scanned files are logged as skipped. See [`measurement/SCANNED_RESULTS.md`](measurement/SCANNED_RESULTS.md).
 - **Unusual layouts go to review.** The rules were written for the five layouts in the sample set. Real invoices will need more rules, added only where the measurements show errors.
 - **The sample set is synthetic.** Accuracy on real invoices has not been measured.
 - **The browser upload page is local only.** Run `python -m invoice_inbox.web` and open http://127.0.0.1:5000. It is not hosted anywhere.
