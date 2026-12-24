@@ -1,0 +1,53 @@
+{
+  "note": "Made-up scanned copies of sample invoices, with the same recorded answers.",
+  "invoices": [
+    {
+      "file": "scan_invoice_01_stacked.pdf",
+      "layout": "stacked",
+      "vendor": "Brightwater Office Supply Ltd.",
+      "invoice_number": "INV-2026-0001",
+      "date": "2026-03-02",
+      "total": "1505.59"
+    },
+    {
+      "file": "scan_invoice_02_tax_and_long_date.pdf",
+      "layout": "tax_and_long_date",
+      "vendor": "Cedar Ridge Print Co.",
+      "invoice_number": "INV-2026-0002",
+      "date": "2026-09-20",
+      "total": "2957.23"
+    },
+    {
+      "file": "scan_invoice_04_table.pdf",
+      "layout": "table",
+      "vendor": "Pinecrest Catering Ltd.",
+      "invoice_number": "INV-2026-0004",
+      "date": "2026-11-04",
+      "total": "2516.22"
+    },
+    {
+      "file": "scan_invoice_05_balance_due.pdf",
+      "layout": "balance_due",
+      "vendor": "Quillfeather Software Inc.",
+      "invoice_number": "INV-2026-0005",
+      "date": "2026-08-04",
+      "total": "3150.82"
+    },
+    {
+      "file": "scan_invoice_06_stacked.pdf",
+      "layout": "stacked",
+      "vendor": "Tessellate Parts Corp.",
+      "invoice_number": "INV-2026-0006",
+      "date": "2026-10-08",
+      "total": "3821.90"
+    },
+    {
+      "file": "scan_invoice_09_table.pdf",
+      "layout": "table",
+      "vendor": "Brightwater Office Supply Ltd.",
+      "invoice_number": "INV-2026-0009",
+      "date": "2026-01-02",
+      "total": "2487.68"
+    }
+  ]
+}

@@ -39,7 +39,13 @@ An invoice is a duplicate when its vendor, invoice number, and total match an in
 
 - A file that is not a portable document (.pdf) file is logged as skipped.
 - A file that cannot be opened, is empty, or has no text layer is logged as skipped with the reason. The run continues.
-- Scanned files are treated as unreadable for now. The guide leaves scanned reading as an optional stage.
+- Scanned files (no text layer) are read with Tesseract optical character recognition when it is installed. Without it, they are logged as skipped with the reason.
+
+## Scanned invoices (OCR)
+
+- **Every OCR-read field is capped at 0.75,** below the 0.80 threshold, so every scanned invoice goes to review. Recognition errors such as a 5 read as an S are easy to miss on a quick look, so a person checks each one.
+- **Measured on six clean rendered scans:** 100% field accuracy and 0 wrong values accepted. Real scans (skewed, low resolution, stamped) will score lower. Measure them before relying on OCR.
+- **Resolution 300 dpi** is used when rendering each page for OCR.
 
 ## Known weak points
 
