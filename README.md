@@ -1,3 +1,5 @@
+[![tests](https://github.com/Totallyn0tJeni/invoice-inbox-automator/actions/workflows/tests.yml/badge.svg)](https://github.com/Totallyn0tJeni/invoice-inbox-automator/actions/workflows/tests.yml)
+
 # Invoice Inbox Automator
 
 Drop invoice files into a folder, run one command, and get a spreadsheet of the vendor, invoice number, date, and total from each one. Any row the tool is unsure about goes to a separate review spreadsheet with the reason written beside it. Duplicate invoices are skipped, and every run is logged with a timestamp.
@@ -96,6 +98,10 @@ To regenerate the sample set, install the development requirements and run `pyth
 - **The browser upload page is local only.** Run `python -m invoice_inbox.web` and open http://127.0.0.1:5000. It is not hosted anywhere.
 
 See [`docs/decision-log.md`](docs/decision-log.md) for the reasoning behind each rule and the cases where it fails.
+
+## Stretch goal: customer feedback themes
+
+The same flow applies to a folder of feedback comments. `python -m feedback_themes run --inbox feedback_samples --out output` counts how many comments mention each theme (delivery, price, quality, support, usability) and sends comments with no matching theme to a review workbook. `python -m feedback_themes evaluate` measures this against `measurement/feedback_ground_truth.json`. The method and its known weak points are in [`docs/feedback-decision-log.md`](docs/feedback-decision-log.md).
 
 ## License
 
